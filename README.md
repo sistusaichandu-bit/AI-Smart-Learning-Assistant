@@ -89,7 +89,7 @@ AI generates the required output.
 Results are displayed instantly to the user.
 Screenshots
 
-Add screenshots of:
+Presented and Tested
 Homepage
 AI Tutor
 Study Notes Generator
@@ -97,14 +97,6 @@ Quiz Generator
 Learning Roadmap Generator
 Subject Selection Interface
 
-
-Installation
-
-Clone the repository:
-git clone https://github.com/yourusername/AI-Smart-Learning-Assistant.git
-
-Move into the project folder:
-cd AI-Smart-Learning-Assistant
 
 Install dependencies:
 
@@ -116,7 +108,6 @@ streamlit run app.py
 Future Scope
 
 Future improvements may include:
-
 Student login system
 Progress tracking dashboard
 Voice-based interaction
@@ -126,9 +117,5 @@ Personalised learning analytics
 AI-powered exam preparation assistant
 GitHub Repository
 
-Replace the link below with your repository URL:
-
-https://github.com/yourusername/AI-Smart-Learning-Assistant
 Conclusion
-
 AI Smart Learning Assistant demonstrates how Artificial Intelligence can be used to enhance educational accessibility and support students in their learning journey. By providing personalised assistance, study materials, and learning guidance, the application contributes towards achieving Sustainable Development Goal 4: Quality Education.
